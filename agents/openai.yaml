@@ -1,0 +1,4 @@
+interface:
+  display_name: "Frontend Design System QA"
+  short_description: "Mirror OMO v4.14 frontend design-system and visual QA workflow."
+  default_prompt: "Use the OMO v4.14-style frontend workflow: create or update DESIGN.md first, implement token-driven reusable components, and require fresh rendered visual QA evidence before done."
